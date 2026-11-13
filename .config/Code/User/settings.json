@@ -44,7 +44,7 @@
       "icon": "bug"
     }
   },
-  "todo-tree.ripgrep.ripgrep": "/usr/bin/rg",
+  // "todo-tree.ripgrep.ripgrep": "rg",
   "editor.bracketPairColorization.enabled": true,
   "editor.tokenColorCustomizations": {
     "textMateRules": [
@@ -234,4 +234,16 @@
   "zenMode.centerLayout": true,
   "workbench.editor.centeredLayoutFixedWidth": true,
   "workbench.editor.centeredLayoutAutoResize": true,
+  "json.schemaDownload.trustedDomains": {
+    "https://developer.microsoft.com/json-schemas/": true,
+    "https://json-schema.org/": true,
+    "https://json.schemastore.org/": true,
+    "https://models.dev/model-schema.json": true,
+    "https://opencode.ai/config.json": true,
+    "https://raw.githubusercontent.com/devcontainers/spec/": true,
+    "https://raw.githubusercontent.com/microsoft/vscode/": true,
+    "https://schemastore.azurewebsites.net/": true,
+    "https://spec.openapis.org/": true,
+    "https://www.schemastore.org/": true
+  },
 }
