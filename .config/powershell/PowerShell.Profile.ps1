@@ -37,7 +37,9 @@ if ($IsWindows) {
 }
 
 . "$PSScriptRoot/PowerShell.Utils.ps1"
-. "$PSScriptRoot/PowerShell.Autocompletions.ps1"
+
+# Performance issue at startup
+# . "$PSScriptRoot/PowerShell.Autocompletions.ps1"
 
 # --- PSReadLine ---
 Set-PSReadLineOption -PredictionSource History
